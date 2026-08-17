@@ -1,0 +1,449 @@
+/* Base Styles & Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header / Navbar */
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header img {
+  max-height: 45px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+header nav a {
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #3498db;
+}
+
+/* Social Links in Header */
+header div:last-child {
+  display: flex;
+  gap: 1rem;
+}
+
+header div:last-child a {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* 1. Hero Section */
+#home {
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("https://daludug.com/wp-content/uploads/2021/05/security-service-training-img-1.jpg")
+      no-repeat center center/cover;
+  color: #fff;
+  text-align: left;
+  padding: 8rem 5%;
+}
+
+#home p {
+  color: #3498db;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+#home h1 {
+  font-size: 3rem;
+  max-width: 900px;
+  line-height: 1.2;
+}
+
+/* 2. About Section */
+#about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 6rem 5%;
+  background-color: #fff;
+}
+
+#about > div:nth-of-type(1) h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+#about > div:nth-of-type(1) p {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+#about > div:nth-of-type(1) a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #3498db;
+  font-weight: bold;
+}
+
+/* Statistics Box */
+#about > div:nth-of-type(2) {
+  background-color: #1e88e5;
+  color: #fff;
+  padding: 3rem;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+#about > div:nth-of-type(2) h3 {
+  grid-column: span 2;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: -1rem;
+}
+
+#about > div:nth-of-type(2) strong {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+#about > div:nth-of-type(2) span {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* 3. Services Section (100% Sax ah - Grid & Images) */
+#services {
+  padding: 6rem 5%;
+  background-color: #f4f6f9;
+}
+
+#services > header {
+  text-align: center;
+  background: none;
+  color: #111;
+  display: block;
+  margin-bottom: 3rem;
+  padding: 0;
+}
+
+#services > header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#services > header p {
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#services > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+#services article {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#services article:hover {
+  transform: translateY(-5px);
+}
+
+#services article img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block;
+}
+
+#services article h3 {
+  font-size: 1.25rem;
+  color: #111;
+  padding: 1.2rem 1.2rem 0.5rem 1.2rem;
+}
+
+#services article p {
+  font-size: 0.95rem;
+  color: #666;
+  padding: 0 1.2rem 1.5rem 1.2rem;
+  flex-grow: 1;
+}
+
+/* 4. Why Choose Us Section */
+#why-choose-us {
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("https://daludug.com/wp-content/uploads/2021/05/security-service-training-img-1.jpg")
+      no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 6rem 5%;
+}
+
+#why-choose-us > p {
+  color: #3498db;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+#why-choose-us h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #fff;
+}
+
+#why-choose-us > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+#why-choose-us article {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2.5rem 1.5rem;
+  border-radius: 8px;
+  text-align: left;
+}
+
+#why-choose-us article h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #fff;
+}
+
+#why-choose-us article p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+/* 5. News Section */
+#news {
+  padding: 6rem 5%;
+  background-color: #fff;
+}
+
+#news > header {
+  text-align: center;
+  margin-bottom: 3rem;
+  background: none;
+  color: #111;
+  display: block;
+  padding: 0;
+}
+
+#news > header p {
+  color: #3498db;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+#news > header h2 {
+  font-size: 2.5rem;
+}
+
+#news > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+#news article {
+  background: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+}
+
+#news article img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#news article h3 {
+  padding: 1rem 1.2rem 0.5rem 1.2rem;
+  font-size: 1.2rem;
+}
+
+#news article time {
+  display: block;
+  padding: 0 1.2rem;
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+#news article p {
+  padding: 0 1.2rem 1.5rem 1.2rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* 6. Contact Section */
+#contact {
+  background-color: #111;
+  color: #fff;
+  padding: 6rem 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+#contact > header {
+  background: none;
+  padding: 0;
+  display: block;
+}
+
+#contact > header h2 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+#contact > header p {
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+#contact address p {
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+#contact address strong {
+  color: #fff;
+}
+
+#contact address a {
+  color: #3498db;
+}
+
+/* Contact Form */
+#contact form {
+  background: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+#contact form div {
+  margin-bottom: 1.2rem;
+}
+
+#contact form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+#contact form input,
+#contact form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background: #222;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#contact form textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+#contact form button {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+#contact form button:hover {
+  background-color: #2980b9;
+}
+
+/* Footer */
+footer {
+  background-color: #0a0a0a;
+  color: #888;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #222;
+}
+
+footer a {
+  color: #3498db;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  #about,
+  #contact {
+    grid-template-columns: 1fr;
+  }
+}
